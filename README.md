@@ -41,61 +41,82 @@ Six-owner AI engineering squad with deterministic harness for Claude Code, Codex
 | 블로그 | [dongjinnam.github.io](https://github.com/DongJinNam/dongjinnam.github.io) | 기술·개발 블로그 |
 | 취미 | [runtrip](https://github.com/DongJinNam/runtrip) | 관광지 Open API 기반 러닝 코스 추천 프로젝트 |
 | 취미 | [solsol-jump-game](https://github.com/DongJinNam/solsol-jump-game) | 브라우저 점프 게임 |
-| 취미 | [encar-collector](https://github.com/DongJinNam/encar-collector) | 조건에 맞는 중고차 정보를 수집하는 생활 도구 |
 | 취미 | [qr-code-aws-amplify](https://github.com/DongJinNam/qr-code-aws-amplify) | QR 도장 수집·완료 확인 프로젝트 |
+| 개발 도구 | [silent-first-pr-ci-guardian](https://github.com/DongJinNam/silent-first-pr-ci-guardian) | 검토가 필요한 PR과 CI 실패를 선별해 패치와 답변 초안을 만드는 도구 |
 
-## 학업
-
-대학 과제부터 실무 기술 학습까지 모은 기록입니다. 포크는 참고·소스 분석 목록으로 구분하며 기여 실적을 의미하지 않습니다.
+## 학습 기록과 개인 도구
 
 <details>
-<summary>대학 수업·캡스톤 (10)</summary>
+<summary>대학 수업과 캡스톤 (9)</summary>
 
 | 저장소 | 내용 |
-| --- | --- |
+|---|---|
 | [2016_2_dataStructure](https://github.com/DongJinNam/2016_2_dataStructure) | 자료구조 |
 | [2016_2_graphics](https://github.com/DongJinNam/2016_2_graphics) | OpenGL 컴퓨터 그래픽스 |
 | [2016_2_network](https://github.com/DongJinNam/2016_2_network) | 컴퓨터 네트워크 |
 | [2016_2_unix](https://github.com/DongJinNam/2016_2_unix) | Unix |
+| [2017-02-CS](https://github.com/DongJinNam/2017-02-CS) | 암호학·네트워크 보안 |
+| [2017-02-Embedded](https://github.com/DongJinNam/2017-02-Embedded) | 임베디드 소프트웨어 |
+| [2017-02-Java](https://github.com/DongJinNam/2017-02-Java) | Java 프로그래밍 |
 | [2017_1_os](https://github.com/DongJinNam/2017_1_os) | 운영체제 |
 | [2017_1_problem_solving](https://github.com/DongJinNam/2017_1_problem_solving) | 문제 해결 |
-| [2017-02-CS](https://github.com/DongJinNam/2017-02-CS) | 암호학·네트워크 보안 |
-| [2017-02-Java](https://github.com/DongJinNam/2017-02-Java) | Java 프로그래밍 |
-| [2017-02-Embedded](https://github.com/DongJinNam/2017-02-Embedded) | 임베디드 소프트웨어 |
-| [DiTAS](https://github.com/DongJinNam/DiTAS) | 2018년 Django 캡스톤 프로젝트 |
 
 </details>
 
 <details>
-<summary>알고리즘·코딩테스트 (4)</summary>
+<summary>알고리즘과 코딩 테스트 (4)</summary>
 
 | 저장소 | 내용 |
-| --- | --- |
+|---|---|
+| [algorithm](https://github.com/DongJinNam/algorithm) | 백준 알고리즘 풀이 |
 | [boj](https://github.com/DongJinNam/boj) | C++ 백준 풀이 |
 | [boj_java](https://github.com/DongJinNam/boj_java) | Java 백준 풀이 |
-| [algorithm](https://github.com/DongJinNam/algorithm) | 백준 알고리즘 풀이 |
 | [coding-test](https://github.com/DongJinNam/coding-test) | 코딩테스트 기록 |
 
 </details>
 
 <details>
-<summary>기술 학습·실습 (11)</summary>
+<summary>기술 실습 (10)</summary>
 
 | 저장소 | 내용 |
-| --- | --- |
-| [AndroidStart](https://github.com/DongJinNam/AndroidStart) | Android 학습 |
-| [javascript-study](https://github.com/DongJinNam/javascript-study) | JavaScript 학습 |
-| [python](https://github.com/DongJinNam/python) | Python·알고리즘·웹 프레임워크 연습 |
-| [playground](https://github.com/DongJinNam/playground) | 개발 학습·실험 코드 |
-| [study-project](https://github.com/DongJinNam/study-project) | 프로젝트 준비용 튜토리얼 |
-| [chatgpt-experience](https://github.com/DongJinNam/chatgpt-experience) | ChatGPT 활용 기록 |
-| [openai-test](https://github.com/DongJinNam/openai-test) | OpenAI 활용 테스트 기록 |
-| [elastic-stack](https://github.com/DongJinNam/elastic-stack) | Docker Compose 기반 ELK 실습 |
-| [FoodTruck](https://github.com/DongJinNam/FoodTruck) | Docker Compose·ECS 학습용 예제 |
+|---|---|
 | [amplify-vite-react-template](https://github.com/DongJinNam/amplify-vite-react-template) | Amplify·React·Vite 스타터 |
-| [codelab](https://github.com/DongJinNam/codelab) | Google Codelab 학습 |
+| [Application](https://github.com/DongJinNam/Application) | Android 앱 실습 |
+| [chatgpt-experience](https://github.com/DongJinNam/chatgpt-experience) | ChatGPT 활용 기록 |
+| [codelab](https://github.com/DongJinNam/codelab) | Google Codelab 메모 |
+| [elastic-stack](https://github.com/DongJinNam/elastic-stack) | Docker Compose 기반 ELK 실습 |
+| [FoodTruck](https://github.com/DongJinNam/FoodTruck) | Docker Compose·ECS 학습 자료 안내 |
+| [javascript-study](https://github.com/DongJinNam/javascript-study) | JavaScript 학습 |
+| [openai-test](https://github.com/DongJinNam/openai-test) | OpenAI 실험 메모 |
+| [playground](https://github.com/DongJinNam/playground) | 개발 학습·실험 코드 |
+| [toyproject](https://github.com/DongJinNam/toyproject) | Android·Django·React·Spring Boot 연습 |
 
 </details>
+
+<details>
+<summary>개인 도구 (1)</summary>
+
+| 저장소 | 내용 |
+|---|---|
+| [encar-collector](https://github.com/DongJinNam/encar-collector) | 조건에 맞는 중고차 정보를 수집하는 생활 도구 |
+
+</details>
+
+<details>
+<summary>기타 학습 프로젝트 (4)</summary>
+
+| 저장소 | 내용 |
+|---|---|
+| [AndroidStart](https://github.com/DongJinNam/AndroidStart) | Android 학습 |
+| [DiTAS](https://github.com/DongJinNam/DiTAS) | 2018년 Django 캡스톤 프로젝트 |
+| [python](https://github.com/DongJinNam/python) | Python·알고리즘·웹 프레임워크 연습 |
+| [study-project](https://github.com/DongJinNam/study-project) | 프로젝트 준비용 튜토리얼 |
+
+</details>
+
+## 참고용 포크
+
+아래는 실습과 소스 분석에 참고한 포크입니다. 병합된 기여 내역은 위의 Open Source Contributions에서 확인할 수 있습니다.
 
 <details>
 <summary>참고용 포크·소스 분석 (16)</summary>
@@ -120,7 +141,3 @@ Six-owner AI engineering squad with deterministic harness for Claude Code, Codex
 | [r2dbc-mysql](https://github.com/DongJinNam/r2dbc-mysql) | R2DBC MySQL 소스 분석·기여 준비 |
 
 </details>
-
----
-
-분류 기준: 저장소 설명과 README의 주된 목적. 정리 기준일: 2026-11-20.
